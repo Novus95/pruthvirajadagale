@@ -2,10 +2,6 @@
 <img src="banner.png" width="100%">
 </p>
 
-# Hi 👋 I'm Pruthviraj Adagale
-
-### Full Stack Developer | AI/ML Enthusiast | Open Source Learner
-
 ---
 
 ## 🚀 About Me
@@ -22,11 +18,10 @@
 <p align="center">
 <img src="https://skillicons.dev/icons?i=cpp,java,python,react,nodejs,mongodb,mysql,git,docker,vscode"/>
 </p>
-Java • Python • C++ • React • Node.js • Express • MongoDB • MySQL • Git • Docker
+
 
 ---
 
-## 📈 GitHub Stats
 
 ## 📊 GitHub Stats
 
@@ -57,11 +52,11 @@ Java • Python • C++ • React • Node.js • Express • MongoDB • MySQL 
 
 <p align="center">
 
-<a href="https://linkedin.com/in/YOUR-LINK">
+<a href="https://linkedin.com/in/pruthviraj-adagale">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:pruthivirajadagale95@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
 </a>
 
@@ -71,8 +66,4 @@ Java • Python • C++ • React • Node.js • Express • MongoDB • MySQL 
 
 </p>
 
-LinkedIn
 
-Portfolio
-
-Email
